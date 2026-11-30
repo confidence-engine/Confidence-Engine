@@ -1,7 +1,7 @@
 # Asset directional hit-rate summary
-- files: 681
-- items_examined: 110398
-- items_with_prediction: 5668
+- files: 682
+- items_examined: 110483
+- items_with_prediction: 5674
 - items_with_outcome: 191
 
 ## Overall
